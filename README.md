@@ -45,7 +45,7 @@ Full breakdown: [How to Extract a Writing Voice From 86,595 Tweets](process.md)
 
 ## Why open source
 
-"The file isn't the moat. The person is." Anyone can use this file to generate content in this voice. Nobody can generate the three years of terminal shitposting that produced it — or the in-jokes that only mean something because of the history behind them. Chain don't lie.
+"The file isn't the moat. swagt0shi is." anyone can use this file to generate content in this voice. nobody can generate the three years of terminal shitposting that produced it — or the in-jokes that only mean something because of the history behind them. world sheesh btw.
 
 ## Links
 
@@ -57,9 +57,8 @@ Full breakdown: [How to Extract a Writing Voice From 86,595 Tweets](process.md)
 
 Art, artifacts, and satire by swagt0shi. 1 onchain pop-up, 23 writing modes, 406 "world peace btw"s, 133,328 likes given, 0 five-star reviews (nobody asked).
 
-- Courses — there is no course. touch grass, then make stuff
-- Art — swagpepes, world peace cards, GOOD\*VS\*EVIL 1/1s
-- The free(ish) mint — supply: 111, price: free(ish), where: stealth cuz bots, wen: soon tbh
+- Courses — there is no course (yet hehe). touch grass, then make stuff
+- Art — swagpepes, world peace cards, b-sides, chaotic goods, snapped
 
 ---
 
